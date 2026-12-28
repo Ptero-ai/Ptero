@@ -4,6 +4,7 @@
 [![WordPress Plugin](https://img.shields.io/badge/WordPress-Plugin-blueviolet)](https://wordpress.org/)
 
 [![AI Models by ModelRunner](https://modelrunner.ai/badge.svg)](https://modelrunner.ai/?utm_source=github&utm_medium=referral&utm_campaign=oss-program) and minirouter
+[![Powered by DartNode](https://dartnode.com/branding/DN-Open-Source-sm.png)](https://dartnode.com "Powered by DartNode - Free VPS for Open Source")
 
 Powered by Webclaw
 
